@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دليل خصومات مميز — جميع الفروع 2026</title>
+<meta name="description" content="دليل تفاعلي لجميع خصومات ومزايا برنامج مميز لمنسوبي وزارة الشؤون الإسلامية بجميع فروع المملكة">
+<meta name="theme-color" content="#0E5C4A">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="خصومات مميز">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230E5C4A'/%3E%3Ctext x='50' y='68' font-size='55' text-anchor='middle'%3E%F0%9F%8F%B7%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%B7%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F3EEE3; --paper:#FFFFFF;
+    --teal-deep:#0E5C4A; --teal-darker:#0A3D31; --teal-tint:#E4EFEA;
+    --gold:#AE8A52; --gold-light:#E9DCC1;
+    --ink:#22241F; --ink-soft:#5B6058; --line:#E4DFD1;
+    --red-crescent:#C23B34;
+    --shadow: 0 10px 30px -14px rgba(14,92,74,0.28);
+    --radius: 18px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background: radial-gradient(1200px 500px at 100% -10%, var(--teal-tint), transparent 60%), var(--cream);
+    color:var(--ink); font-family:'IBM Plex Sans Arabic', sans-serif;
+    min-height:100vh; padding-bottom:80px;
+  }
+  h1,h2,h3{font-family:'Cairo', sans-serif;}
+  a{color:inherit;}
+
+  .mode-banner{
+    padding:8px 16px; font-size:11.5px; font-weight:600; text-align:center;
+    display:flex; align-items:center; justify-content:center; gap:7px; flex-wrap:wrap;
+  }
+  .mode-banner .dot{width:7px;height:7px;border-radius:50%;}
+  .mode-cloud{background:#e6f4ea; color:#1e7e34;} .mode-cloud .dot{background:#1e7e34;}
+  .mode-local{background:#fff3cd; color:#8a6d00;} .mode-local .dot{background:#c99b00;}
+
+  header{ padding:26px 20px 20px; position:relative; overflow:hidden; border-bottom:1px solid var(--line); }
+  .deco{ position:absolute; top:-40px; left:-40px; width:200px; height:200px;
+    background:linear-gradient(135deg, var(--teal-deep), var(--teal-darker));
+    transform:rotate(45deg); opacity:.08; border-radius:28px; pointer-events:none; }
+  .eyebrow{ display:flex; align-items:center; gap:8px; font-size:12px; color:var(--teal-deep);
+    font-weight:600; margin-bottom:8px; }
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);}
+  header h1{ font-size:clamp(24px,4.2vw,38px); margin:0 0 6px; color:var(--teal-darker); font-weight:900; }
+  header p.sub{ margin:0; color:var(--ink-soft); font-size:14px; max-width:640px; line-height:1.7; }
+  .badge-row{ display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+  .badge-count{ display:inline-flex; align-items:center; gap:7px; background:var(--paper);
+    border:1px solid var(--line); border-radius:999px; padding:6px 13px;
+    font-size:12.5px; font-weight:600; color:var(--teal-deep); box-shadow:var(--shadow); }
+
+  /* Region selector */
+  .region-bar{
+    padding:12px 16px 4px; overflow-x:auto; -webkit-overflow-scrolling:touch;
+    display:flex; gap:8px; scrollbar-width:thin;
+  }
+  .region-chip{
+    flex:none; border:1.5px solid var(--line); background:var(--paper); color:var(--ink-soft);
+    padding:9px 16px; border-radius:999px; font-size:13.5px; font-weight:700;
+    cursor:pointer; transition:.15s; white-space:nowrap; font-family:'Cairo',sans-serif;
+  }
+  .region-chip:hover{border-color:var(--teal-deep);}
+  .region-chip.active{background:var(--teal-deep); border-color:var(--teal-deep); color:#fff;}
+  .region-chip .rcount{opacity:.7; font-size:11px; font-weight:600;}
+
+  .controls{
+    position:sticky; top:0; z-index:20;
+    background:rgba(243,238,227,.94); backdrop-filter:blur(8px);
+    padding:12px 16px; border-bottom:1px solid var(--line);
+  }
+  .search-row{ display:flex; gap:8px; max-width:1100px; margin:0 auto 10px; }
+  .search-box{ flex:1; position:relative; }
+  .search-box input{
+    width:100%; padding:12px 40px 12px 14px; border-radius:13px;
+    border:1.5px solid var(--line); background:var(--paper);
+    font-family:inherit; font-size:14.5px; color:var(--ink); outline:none;
+  }
+  .search-box input:focus{border-color:var(--teal-deep);}
+  .search-box svg{position:absolute; right:13px; top:50%; transform:translateY(-50%); opacity:.45; pointer-events:none;}
+  .chips{ display:flex; gap:7px; flex-wrap:wrap; max-width:1100px; margin:0 auto; }
+  .chip{
+    border:1.5px solid var(--line); background:var(--paper); color:var(--ink-soft);
+    padding:6px 12px; border-radius:999px; font-size:12.5px; font-weight:600;
+    cursor:pointer; transition:.15s; white-space:nowrap; font-family:inherit;
+  }
+  .chip:hover{border-color:var(--teal-deep);}
+  .chip.active{background:var(--teal-deep); border-color:var(--teal-deep); color:#fff;}
+  .chip .count{opacity:.7; font-size:11px;}
+
+  main{max-width:1100px; margin:0 auto; padding:22px 16px;}
+  .region-title{
+    font-family:'Cairo',sans-serif; font-size:19px; font-weight:800; color:var(--teal-darker);
+    margin:0 0 16px; display:flex; align-items:center; gap:10px;
+  }
+  .region-title::after{content:""; flex:1; height:1.5px; background:linear-gradient(to left, var(--gold), transparent);}
+  .grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(290px,1fr)); gap:14px; }
+  .card{
+    background:var(--paper); border:1px solid var(--line); border-radius:var(--radius);
+    padding:18px; box-shadow:var(--shadow); position:relative; overflow:hidden;
+    display:flex; flex-direction:column; gap:10px;
+  }
+  .card::before{
+    content:""; position:absolute; top:0; right:0; width:64px; height:64px;
+    background:linear-gradient(135deg, var(--gold-light), transparent 70%);
+    opacity:.7; border-radius:0 0 0 64px; pointer-events:none;
+  }
+  .card-top-row{ display:flex; justify-content:space-between; align-items:flex-start; gap:8px; z-index:1; }
+  .cat-tag{
+    display:inline-flex; align-items:center; gap:5px; background:var(--teal-tint);
+    color:var(--teal-deep); font-size:11px; font-weight:700; padding:4px 10px; border-radius:999px;
+  }
+  .new-tag{
+    background:var(--red-crescent); color:#fff; font-size:10px; font-weight:700;
+    padding:3px 8px; border-radius:999px; white-space:nowrap;
+  }
+  .shared-tag{
+    background:var(--gold-light); color:#6b5427; font-size:10px; font-weight:700;
+    padding:3px 8px; border-radius:999px; white-space:nowrap;
+  }
+  .card h3{ margin:0; font-size:17.5px; color:var(--ink); font-weight:800; z-index:1; line-height:1.35; }
+  .discount-row{ display:flex; align-items:baseline; gap:8px; z-index:1; }
+  .discount-num{ font-family:'Cairo',sans-serif; font-weight:900; font-size:32px; color:var(--teal-deep); line-height:1; }
+  .discount-label{font-size:12px; color:var(--ink-soft);}
+  .details{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:4px;
+    font-size:13px; color:var(--ink-soft); z-index:1; }
+  .details li{position:relative; padding-right:13px; line-height:1.55;}
+  .details li::before{content:"—"; position:absolute; right:0; color:var(--gold);}
+  .meta{ margin-top:auto; padding-top:10px; border-top:1px dashed var(--line);
+    display:flex; flex-wrap:wrap; gap:6px 14px; font-size:12px; color:var(--ink-soft); z-index:1; }
+  .meta span{display:flex; align-items:center; gap:4px;}
+  .meta a{text-decoration:none; color:var(--teal-deep); font-weight:600;}
+  .empty{ text-align:center; padding:50px 20px; color:var(--ink-soft); }
+  .empty .big{font-size:40px; margin-bottom:8px;}
+
+  .fab{
+    position:fixed; bottom:20px; left:20px; z-index:40;
+    background:var(--teal-deep); color:#fff; border:none; border-radius:999px;
+    padding:13px 18px; font-family:inherit; font-weight:700; font-size:13.5px;
+    display:flex; align-items:center; gap:7px; cursor:pointer;
+    box-shadow:0 12px 24px -8px rgba(14,92,74,.5);
+  }
+  .fab:hover{background:var(--teal-darker);}
+  .overlay{
+    position:fixed; inset:0; background:rgba(20,26,22,.5); z-index:50;
+    display:none; align-items:flex-start; justify-content:center; padding:32px 14px; overflow:auto;
+  }
+  .overlay.show{display:flex;}
+  .panel{
+    background:var(--cream); border-radius:18px; max-width:560px; width:100%;
+    padding:24px; box-shadow:0 30px 60px -20px rgba(0,0,0,.4); position:relative;
+  }
+  .panel h2{margin:0 0 4px; color:var(--teal-darker); font-size:20px;}
+  .panel .desc{font-size:12.5px; color:var(--ink-soft); margin:0 0 16px; line-height:1.6;}
+  .close-btn{ position:absolute; top:14px; left:14px; background:none; border:none;
+    font-size:19px; cursor:pointer; color:var(--ink-soft); }
+  .field{margin-bottom:13px;}
+  .field label{display:block; font-size:12.5px; font-weight:700; margin-bottom:5px;}
+  .field input, .field select, .field textarea{
+    width:100%; padding:10px 12px; border-radius:9px; border:1.5px solid var(--line);
+    font-family:inherit; font-size:13.5px; background:var(--paper); color:var(--ink); outline:none;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{border-color:var(--teal-deep);}
+  .field textarea{resize:vertical; min-height:64px;}
+  .field-row{display:flex; gap:10px;}
+  .field-row .field{flex:1;}
+  .primary-btn{
+    background:var(--teal-deep); color:#fff; border:none; padding:12px 16px; border-radius:11px;
+    font-family:inherit; font-weight:700; font-size:13.5px; cursor:pointer; width:100%;
+  }
+  .primary-btn:hover{background:var(--teal-darker);}
+  .primary-btn:disabled{opacity:.6; cursor:not-allowed;}
+  .ghost-btn{
+    background:none; border:1.5px solid var(--line); color:var(--ink-soft); padding:9px 13px;
+    border-radius:9px; font-family:inherit; font-weight:600; font-size:12.5px; cursor:pointer;
+  }
+  .pin-gate{text-align:center; padding:8px 0;}
+  .pin-gate input{ text-align:center; letter-spacing:5px; font-size:18px; max-width:170px; margin:12px auto; display:block; }
+  .tabs{display:flex; gap:6px; margin-bottom:14px;}
+  .tab-btn{
+    flex:1; padding:8px; border-radius:9px; border:1.5px solid var(--line); background:var(--paper);
+    font-family:inherit; font-weight:700; font-size:12px; cursor:pointer; color:var(--ink-soft);
+  }
+  .tab-btn.active{background:var(--teal-deep); color:#fff; border-color:var(--teal-deep);}
+  .notice{
+    background:var(--teal-tint); border:1px solid #cfe3da; color:var(--teal-darker); font-size:12px;
+    padding:9px 11px; border-radius:9px; line-height:1.65; margin-bottom:13px;
+  }
+  .err-notice{background:#F6E4E1; border-color:#eccbc6; color:#A23B31;}
+  .list-manage{max-height:260px; overflow:auto; display:flex; flex-direction:column; gap:7px;}
+  .row-manage{
+    display:flex; justify-content:space-between; align-items:center; background:var(--paper);
+    gap:8px; border:1px solid var(--line); border-radius:9px; padding:8px 11px; font-size:12.5px;
+  }
+  .row-manage button{
+    background:#F6E4E1; color:#A23B31; border:none; border-radius:7px; padding:5px 9px;
+    font-size:11.5px; cursor:pointer; font-family:inherit; font-weight:600; flex:none;
+  }
+  footer{text-align:center; padding:26px 18px 8px; color:var(--ink-soft); font-size:11.5px; line-height:1.7;}
+  .toast{
+    position:fixed; bottom:20px; right:20px; background:var(--teal-darker); color:#fff;
+    padding:11px 17px; border-radius:11px; font-size:12.5px; z-index:60; opacity:0;
+    transform:translateY(10px); transition:.25s; pointer-events:none; max-width:80vw;
+  }
+  .toast.show{opacity:1; transform:translateY(0);}
+  @media(max-width:520px){ .field-row{flex-direction:column;} }
+</style>
+</head>
+<body>
+
+<div class="mode-banner" id="modeBanner"><span class="dot"></span><span id="modeBannerText">جارٍ التحقق…</span></div>
+
+<header>
+  <div class="deco"></div>
+  <div class="eyebrow"><span class="dot"></span> وزارة الشؤون الإسلامية والدعوه والإرشاد — إدارة التواصل الداخلي · 2026</div>
+  <h1>دليل خصومات «مميز» — جميع الفروع</h1>
+  <p class="sub">جميع الخصومات والمزايا الموقعة لمنسوبي ومنسوبات الوزارة وذويهم في كل مناطق المملكة، مستخرجة من الكتيب الرسمي وقابلة للبحث والتحديث.</p>
+  <div class="badge-row">
+    <div class="badge-count" id="countBadge">جارِ التحميل…</div>
+  </div>
+</header>
+
+<div class="region-bar" id="regionBar"></div>
+
+<div class="controls">
+  <div class="search-row">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="ابحث باسم الجهة أو الفئة أو نوع الخصم…" aria-label="بحث">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#5B6058" stroke-width="2"/><path d="M21 21L16.5 16.5" stroke="#5B6058" stroke-width="2" stroke-linecap="round"/></svg>
+    </div>
+  </div>
+  <div class="chips" id="chipsRow"></div>
+</div>
+
+<main>
+  <div class="region-title" id="regionTitle"></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="emptyState" style="display:none;">
+    <div class="big">🔍</div>
+    <div>لا توجد نتائج مطابقة في هذا الفرع. جرّب فرعاً أو فئة أخرى.</div>
+  </div>
+</main>
+
+<footer>
+  البيانات مستخرجة من الكتيب الرسمي «برنامج مميز 2026» — إدارة التواصل الداخلي<br>
+  ملاحظة: بعض أسماء الجهات وتفاصيلها استُخرجت آلياً من الكتيب وقد تحتاج مراجعة؛ يمكن تصحيحها أو استكمالها من لوحة الإدارة.
+</footer>
+
+<button class="fab" id="openAdmin">
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="white" stroke-width="2.4" stroke-linecap="round"/></svg>
+  إدارة الخصومات
+</button>
+
+<div class="overlay" id="overlay">
+  <div class="panel">
+    <button class="close-btn" id="closePanel">✕</button>
+
+    <div id="gateView">
+      <h2>لوحة الإدارة</h2>
+      <p class="desc">مخصّصة لمسؤول التواصل الداخلي لإضافة أو حذف الخصومات في أي فرع.</p>
+      <div class="pin-gate">
+        <input type="password" id="pinInput" maxlength="4" placeholder="••••" inputmode="numeric">
+        <button class="primary-btn" id="pinSubmit" style="max-width:200px; margin:0 auto;">دخول</button>
+        <p style="font-size:11px; color:var(--ink-soft); margin-top:9px;">الرمز الافتراضي: 1234</p>
+        <div class="notice err-notice" id="pinError" style="display:none;">رمز غير صحيح، حاول مجدداً.</div>
+      </div>
+    </div>
+
+    <div id="adminView" style="display:none;">
+      <h2>إدارة الخصومات</h2>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="add">إضافة خصم</button>
+        <button class="tab-btn" data-tab="manage">الإضافات اليدوية</button>
+        <button class="tab-btn" data-tab="settings">⚙️ الربط</button>
+      </div>
+
+      <div id="tab-add">
+        <div class="field-row">
+          <div class="field">
+            <label>الفرع *</label>
+            <select id="f_region"></select>
+          </div>
+          <div class="field">
+            <label>الفئة</label>
+            <select id="f_cat"></select>
+          </div>
+        </div>
+        <div class="field">
+          <label>اسم الجهة / الشركة *</label>
+          <input type="text" id="f_name" placeholder="مثال: صيدلية النهدي">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label>نسبة الخصم *</label>
+            <input type="text" id="f_discount" placeholder="مثال: 20%">
+          </div>
+          <div class="field">
+            <label>رقم التواصل</label>
+            <input type="text" id="f_phone" placeholder="05xxxxxxxx" inputmode="tel">
+          </div>
+        </div>
+        <div class="field">
+          <label>تفاصيل العرض (سطر لكل نقطة)</label>
+          <textarea id="f_details" placeholder="على جميع الخدمات&#10;لا يشمل العروض الموسمية"></textarea>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label>الموقع / المدينة</label>
+            <input type="text" id="f_location" placeholder="مثال: تبوك">
+          </div>
+          <div class="field">
+            <label>النطاق</label>
+            <select id="f_scope">
+              <option>يشمل الموظفين وذويهم</option>
+              <option>الموظفين فقط</option>
+            </select>
+          </div>
+        </div>
+        <button class="primary-btn" id="submitDiscount">حفظ الخصم</button>
+      </div>
+
+      <div id="tab-settings" style="display:none;">
+        <div class="notice">اربط الموقع بجدول Google Sheets ليصبح كل خصم جديد يظهر تلقائياً لجميع الزوار فور إضافته — بدون إعادة رفع الملف.</div>
+        <div class="field">
+          <label>رابط CSV المنشور من Google Sheets</label>
+          <input type="text" id="f_sheet_url" dir="ltr" placeholder="https://docs.google.com/spreadsheets/d/.../pub?output=csv" style="font-size:12px;">
+          <p style="font-size:11px;color:var(--ink-soft);margin:6px 0 0;">من Google Sheets: ملف → نشر على الويب → CSV → نسخ الرابط</p>
+        </div>
+        <div class="field">
+          <label>رابط API (Google Apps Script) — اختياري، للإضافة المباشرة</label>
+          <input type="text" id="f_api_url" dir="ltr" placeholder="https://script.google.com/macros/s/.../exec" style="font-size:12px;">
+          <p style="font-size:11px;color:var(--ink-soft);margin:6px 0 0;">إذا ربطت الـ API: أي خصم تضيفه من هنا ينزل مباشرة في جدول Google Sheets ويظهر لجميع الزوار فوراً.</p>
+        </div>
+        <button class="primary-btn" id="saveSettingsBtn">حفظ الإعدادات واختبار الاتصال</button>
+        <div id="settingsStatus" style="margin-top:10px;"></div>
+      </div>
+
+      <div id="tab-manage" style="display:none;">
+        <div class="notice">تظهر هنا الإضافات اليدوية فقط. بيانات الكتيب الرسمي غير قابلة للحذف من هنا.</div>
+        <div class="list-manage" id="manageList"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const REGIONS = ["الرياض","مكة المكرمة","المدينة المنورة","القصيم","الشرقية","تبوك","حائل","الحدود الشمالية","جازان","نجران","عسير","الجوف","الباحة"];
+const CATEGORIES = ["المستشفيات","العيادات التجميلية","الصيدليات","كافيهات ومطاعم","الفنادق والمنتجعات","المتاجر الإلكترونية","المختبرات الطبية","النوادي الرياضية","السيارات","أخرى"];
+const CAT_ICONS = {"المستشفيات":"🏥","العيادات التجميلية":"💉","الصيدليات":"💊","كافيهات ومطاعم":"☕","الفنادق والمنتجعات":"🏨","المتاجر الإلكترونية":"🛍️","المختبرات الطبية":"🧪","النوادي الرياضية":"🏋️","السيارات":"🚗","أخرى":"✨"};
+
+// عروض عامة تسري في جميع الفروع (من الكتيب الرسمي)
+const SHARED = [
+  {id:"sh-1", name:"مختبرات البرج (Al Borg Diagnostics)", category:"المختبرات الطبية", discount:"50%", details:["خصم على التحاليل الفردية"], phone:"", location:"جميع الفروع", scope:"يشمل الموظفين وذويهم"},
+  {id:"sh-2", name:"مختبر ألفا (Alfa Laboratory)", category:"المختبرات الطبية", discount:"50%", details:["خصم على التحاليل الروتينية الفردية"], phone:"", location:"جميع الفروع", scope:"يشمل الموظفين وذويهم"},
+  {id:"sh-3", name:"بيرتا بيوتي", category:"المتاجر الإلكترونية", discount:"10%", details:["كود الخصم: MOIA"], phone:"0500982965", location:"جميع فروع المملكة", scope:"يشمل الموظفين وذويهم"},
+  {id:"sh-4", name:"ريفا — مياه شرب معبأة", category:"المتاجر الإلكترونية", discount:"بكود MOIA", details:["كود الخصم: MOIA","يطبق على 12 كرتوناً فأكثر"], phone:"0533093366", location:"جميع فروع المملكة", scope:"يشمل الموظفين وذويهم"},
+  {id:"sh-5", name:"بودل أبارت هوتيل (Boudl)", category:"الفنادق والمنتجعات", discount:"15%", details:["خصم على الإقامة"], phone:"", location:"السعودية والكويت", scope:"يشمل الموظفين وذويهم"},
+  {id:"sh-6", name:"Prince — للخياطة الرجالية", category:"أخرى", discount:"20%", details:["لا يشمل خياطة الأقمشة الخارجية","لا يشمل أقمشة الصوف ومنتجاتها","لا يشمل شهري شعبان ورمضان","يشمل الملابس الداخلية والبيجامات","لا يسري مع العروض السنوية أو الموسمية"], phone:"", location:"الرياض، خميس مشيط، تبوك، جازان، الخبر، الطائف، ينبع، القصيم، المدينة، مكة، جدة", scope:"يشمل الموظفين وذويهم"},
+];
+
+// بيانات كل فرع (مستخرجة من الكتيب الرسمي — بعض الأسماء استُخرجت آلياً وقد تحتاج مراجعة)
+const REGION_DATA = {
+"الرياض":[
+ {name:"المركز التخصصي الطبي (Specialized Medical Center)", category:"المستشفيات", discount:"خاص", details:["خصومات على جميع الخدمات"], phone:"0114343800", location:"الرياض"},
+ {name:"مركز هدوء الطبي", category:"العيادات التجميلية", discount:"خاص", details:["خصم على الاستشارات النفسية","الخصم لا يشمل بعض الأخصائيين"], phone:"", location:"الرياض"},
+ {name:"عيادات سنان (Snan)", category:"العيادات التجميلية", discount:"خاص", details:["خصم على جميع الخدمات"], phone:"0112292266", location:"طريق عثمان بن عفان، النزهة، الرياض"},
+ {name:"لايانا كير (Layana Care)", category:"العيادات التجميلية", discount:"خاص", details:["خصومات على خدمات المركز"], phone:"0503431255", location:"الرياض — حي الروضة"},
+ {name:"مجمع طبي (جلدية - تجميل - أسنان - ليزر)", category:"العيادات التجميلية", discount:"خاص", details:["خصومات على الخدمات"], phone:"920014144", location:"الرياض — حي الياسمين"},
+ {name:"شبكة حويل السعودية للعناية الطبية", category:"العيادات التجميلية", discount:"خاص", details:["قسم الأسنان","قسم الجلدية والتجميل"], phone:"", location:"الرياض"},
+ {name:"واو تي (WHOA TEA)", category:"كافيهات ومطاعم", discount:"خاص", details:["خصم على المشروبات"], phone:"", location:"الرياض"},
+ {name:"شوفل (SHOVEL)", category:"كافيهات ومطاعم", discount:"10%", details:["10% على القهوة في جميع الفروع","15% على طلبات الموقع الإلكتروني بكود MOIA"], phone:"", location:"الرياض"},
+ {name:"بيباكس كوفي (BEBAX COFFEE)", category:"كافيهات ومطاعم", discount:"خاص", details:["خصم على المنتجات"], phone:"", location:"الرياض"},
+ {name:"الوكيل للعناية بالسيارات", category:"السيارات", discount:"خاص", details:["خصومات على خدمات العناية بالسيارات"], phone:"920004265", location:"الرياض"},
+ {name:"مسمار لخدمات السيارات", category:"السيارات", discount:"بكود MOIA", details:["الحوادث","الصيانة والأعطال","الصيانة الخفيفة"], phone:"", location:"الرياض، الخبر، الدمام، جدة"},
+ {name:"أرضيات الفارس", category:"أخرى", discount:"خاص", details:["خصم على جميع الخدمات"], phone:"920018080", location:"الرياض - جدة - الدمام - الخبر"},
+ {name:"فور ويندز (Four Winds) للشحن", category:"أخرى", discount:"خاص", details:["خدمات الشحن والنقل"], phone:"+966920001011", location:"جدة - الدمام - الرياض - ينبع - الجبيل"},
+ {name:"كلمني (Kalimny)", category:"أخرى", discount:"خاص", details:["خصومات على الخدمات"], phone:"", location:"القصيم - الرياض"},
+],
+"مكة المكرمة":[
+ {name:"خبراء التشخيص (Diagnostic Experts)", category:"المستشفيات", discount:"حتى 50%", details:["25% على الكشوفات الطبية","50% على جميع خدمات الأشعة الطبية","25% على التحاليل المخبرية"], phone:"920006355", location:"مكة المكرمة"},
+ {name:"مستشفى الدكتور عواض البشري", category:"المستشفيات", discount:"حتى 50%", details:["50% على الكشوفات","50% على خدمات الأشعة","15% على خدمات الأسنان","25% على خدمات المختبر","15% على العمليات وحالات التنويم"], phone:"", location:"مكة المكرمة — طريق الليث"},
+ {name:"مستشفيات دله — مركز مكة الطبي", category:"المستشفيات", discount:"خاص", details:["خصومات على الخدمات الطبية","الخصم لا يشمل بعض الخدمات"], phone:"0114977777", location:"مكة المكرمة"},
+ {name:"فندق فيرتا مكة (Verta)", category:"الفنادق والمنتجعات", discount:"150 ريال", details:["جميع أنواع الغرف بسعر 150 ريال","ما عدا موسم رمضان والحج"], phone:"+966565666099", location:"مكة المكرمة — محبس الجن"},
+ {name:"فندق (محبس الجن)", category:"الفنادق والمنتجعات", discount:"150 ريال", details:["جميع أنواع الغرف","ما عدا موسم رمضان والحج"], phone:"", location:"مكة المكرمة — محبس الجن"},
+ {name:"مسمار لخدمات السيارات", category:"السيارات", discount:"بكود MOIA", details:["الحوادث","الصيانة والأعطال","الصيانة الخفيفة"], phone:"", location:"الرياض، الخبر، الدمام، جدة"},
+ {name:"أرضيات الفارس", category:"أخرى", discount:"خاص", details:["خصم على جميع الخدمات"], phone:"920018080", location:"الرياض - جدة - الدمام - الخبر"},
+],
+"المدينة المنورة":[
+ {name:"الوكيل للعناية بالسيارات", category:"السيارات", discount:"خاص", details:["خصومات على خدمات العناية بالسيارات"], phone:"920004265", location:"فروع المملكة"},
+],
+"القصيم":[
+ {name:"مجمع طبي — بريدة", category:"المستشفيات", discount:"حتى 30%", details:["30% على الكشوفات","25% على التحاليل","25% على خدمات العيادات","15% على خدمات أخرى"], phone:"0530994448", location:"القصيم — بريدة"},
+ {name:"مجموعة عادل الطبية (Adel Care)", category:"المستشفيات", discount:"خاص", details:["خصم على جميع الخدمات"], phone:"", location:"القصيم — بريدة"},
+ {name:"مجمع ركن عنايتي لطب الأسنان والجلدية", category:"العيادات التجميلية", discount:"خاص", details:["خصومات على الأسنان والجلدية"], phone:"0163851788", location:"القصيم — بريدة"},
+ {name:"مطعم هني للوجبات السريعة (HANE)", category:"كافيهات ومطاعم", discount:"خاص", details:["خصم على كافة المنتجات"], phone:"", location:"القصيم — بريدة"},
+ {name:"كافية ومطعم بنت الغزال", category:"كافيهات ومطاعم", discount:"خاص", details:["خصم على كافة المنتجات"], phone:"", location:"القصيم — بريدة"},
+ {name:"متجر محاصيل ومشروبات", category:"المتاجر الإلكترونية", discount:"بكود MOIA", details:["كود الخصم في المتجر الإلكتروني"], phone:"", location:"القصيم"},
+ {name:"كراش ماسل (CrushMuscle)", category:"النوادي الرياضية", discount:"خاص", details:["خصومات على الاشتراكات (3 شهور وأكثر)"], phone:"", location:"القصيم"},
+ {name:"مركز العناية بالسيارات — بريدة", category:"السيارات", discount:"خاص", details:["خصم على خدمة الغسيل الفوري"], phone:"0537999515", location:"القصيم — بريدة"},
+ {name:"سويتش (Switch)", category:"أخرى", discount:"خاص", details:["الصيانة والاكسسوارات","الخصم لا يشمل المنتجات المخفضة"], phone:"", location:"القصيم — بريدة"},
+ {name:"كلمني (Kalimny)", category:"أخرى", discount:"خاص", details:["خصومات على الخدمات"], phone:"", location:"القصيم - الرياض"},
+],
+"الشرقية":[
+ {name:"مجمع الدمام الأهلي الطبي", category:"المستشفيات", discount:"50%", details:["50% على الكشوفات والتحاليل والأشعة","خصومات على عيادة الليزر والتجميل","20% على الخدمات التجميلية"], phone:"", location:"الدمام"},
+ {name:"إن جو (N'GO) للعناية بالسيارات", category:"السيارات", discount:"خاص", details:["خصم على جميع الخدمات"], phone:"0553660188", location:"الدمام"},
+ {name:"مسمار لخدمات السيارات", category:"السيارات", discount:"بكود MOIA", details:["الحوادث","الصيانة والأعطال","الصيانة الخفيفة"], phone:"", location:"الرياض، الخبر، الدمام، جدة"},
+ {name:"فور ويندز (Four Winds) للشحن", category:"أخرى", discount:"خاص", details:["خدمات الشحن والنقل"], phone:"+966920001011", location:"جدة - الدمام - الرياض - ينبع - الجبيل"},
+ {name:"أرضيات الفارس", category:"أخرى", discount:"خاص", details:["خصم على جميع الخدمات"], phone:"920018080", location:"الرياض - جدة - الدمام - الخبر"},
+],
+"تبوك":[
+ {name:"شركة عكاظ الحديثة الطبية", category:"المستشفيات", discount:"حتى 25%", details:["25% على الاستشارات الطبية","15% على التحاليل المخبرية","20% على الأشعة والتصوير الطبي","10% على الإجراءات التجميلية والعلاجية (غير الجراحية)","10% على الخدمات الأخرى"], phone:"", location:"تبوك"},
+ {name:"لحياة أفضل", category:"المستشفيات", discount:"حتى 25%", details:["25% على الاستشارات الطبية","15% على التحاليل المخبرية","20% على الأشعة والتصوير الطبي","10% على الإجراءات التجميلية والعلاجية","10% على الخدمات الأخرى"], phone:"", location:"تبوك"},
+ {name:"شركة سوار العناية الطبي", category:"المستشفيات", discount:"حتى 25%", details:["25% على الاستشارات الطبية","20% على الأشعة والتصوير الطبي","10% على الإجراءات التجميلية والعلاجية","10% على الخدمات الأخرى"], phone:"", location:"تبوك"},
+ {name:"تاج الرشاقة (Fitness Crown)", category:"العيادات التجميلية", discount:"35%", details:["خصم على جميع خدمات المركز"], phone:"", location:"تبوك"},
+ {name:"صفوة المهيدب (أسنان)", category:"العيادات التجميلية", discount:"حتى 50%", details:["فتح الملف والكشف والاستشارة مجاناً","علاج الألم مجاناً لغير القادرين","فحص وتنظيف مجاني كل 6 شهور","خصومات تصل إلى 50%"], phone:"114874999", location:"جميع فروع المملكة"},
+ {name:"بست وسترن بلس (Best Western Plus)", category:"الفنادق والمنتجعات", discount:"15%", details:["خصم على الإقامة"], phone:"", location:"تبوك"},
+ {name:"هيلتون جاردن إن (Hilton Garden Inn)", category:"الفنادق والمنتجعات", discount:"أسعار خاصة", details:["أسعار تفضيلية على الغرف مع الإفطار"], phone:"966592812544", location:"تبوك"},
+ {name:"سكاي لاين (Skyline)", category:"الفنادق والمنتجعات", discount:"15%", details:["خصم على الإقامة"], phone:"", location:"تبوك"},
+ {name:"كلاس موتور للعناية بالسيارات", category:"السيارات", discount:"65%", details:["أفلام الحماية PPF","أفلام العزل الحراري للسيارات والمباني","طبقات النانو سيراميك"], phone:"0560308870", location:"حائل - تبوك"},
+],
+"حائل":[
+ {name:"الأهلي الطبي (Alahli Medical)", category:"المستشفيات", discount:"خاص", details:["خصومات للخدمات الطبية"], phone:"920006355", location:"حائل"},
+ {name:"مجمع ابن سينا الطبي (Ibn Sina Polyclinic)", category:"المستشفيات", discount:"حتى 50%", details:["50% الكشفيات + الجلدية والتجميل + الأسنان التجميلية","40% الطوارئ","30% الأسنان"], phone:"", location:"حائل"},
+ {name:"مجمع عيادات — حائل", category:"العيادات التجميلية", discount:"خاص", details:["طب الأسنان","طب أمراض الجلدية","التجميل"], phone:"0596994444", location:"حائل"},
+ {name:"أوراكير (OraCare)", category:"العيادات التجميلية", discount:"خاص", details:["خصم على جميع الخدمات"], phone:"", location:"حائل"},
+ {name:"عنايتي الطبي (Enayati Medical Specialist)", category:"العيادات التجميلية", discount:"خاص", details:["خصومات على الخدمات"], phone:"", location:"حائل — حي النقرة وحي المنتزه الغربي"},
+ {name:"مطعم سولاي ستيك هاوس", category:"كافيهات ومطاعم", discount:"خاص", details:["خصم + مشروب ساخن مجاناً"], phone:"0534667077", location:"حائل — النقرة — شارع العريفي"},
+ {name:"محل نظارات — حائل", category:"أخرى", discount:"خاص", details:["خصم على النظارات الطبية","خصم على النظارات الشمسية"], phone:"", location:"حائل"},
+ {name:"كلاس موتور للعناية بالسيارات", category:"السيارات", discount:"65%", details:["أفلام الحماية PPF","أفلام العزل الحراري","طبقات النانو سيراميك"], phone:"0560308870", location:"حائل - تبوك"},
+],
+"الحدود الشمالية":[
+ {name:"عيادات برلين (Berlin)", category:"العيادات التجميلية", discount:"خاص", details:["خصومات على الخدمات"], phone:"0114977777", location:"عرعر"},
+ {name:"أوريانا كلينك (Oriana Clinic)", category:"العيادات التجميلية", discount:"خاص", details:["خصومات على الخدمات"], phone:"", location:"عرعر"},
+ {name:"عيادة فاطمة (Fatima Clinic)", category:"العيادات التجميلية", discount:"خاص", details:["أسنان - جلدية - تجميل - ليزر"], phone:"", location:"عرعر"},
+ {name:"كافية لايتس (LIGHTS)", category:"كافيهات ومطاعم", discount:"خاص", details:["خصم على المشروبات"], phone:"", location:"الحدود الشمالية"},
+ {name:"كافية راشيل (RACHEL)", category:"كافيهات ومطاعم", discount:"خاص", details:["خصم على المنتجات"], phone:"", location:"الحدود الشمالية"},
+ {name:"براونيز (Brownies)", category:"كافيهات ومطاعم", discount:"خاص", details:["خصم على المنتجات"], phone:"", location:"الحدود الشمالية"},
+ {name:"بست فيو كافيه (Best View Cafe & Restaurant)", category:"كافيهات ومطاعم", discount:"خاص", details:["خصم على المنتجات"], phone:"", location:"عرعر"},
+ {name:"مركز رياضة السيدات (Fitness)", category:"النوادي الرياضية", discount:"خاص", details:["خصم على الاشتراكات"], phone:"", location:"الحدود الشمالية"},
+ {name:"تأجير سيارات — رفحاء", category:"السيارات", discount:"يصل إلى نسب خاصة", details:["خصومات على التأجير"], phone:"", location:"رفحاء"},
+ {name:"عباية ميلا", category:"أخرى", discount:"20%", details:["خصم على المنتجات"], phone:"", location:"عرعر"},
+ {name:"أزهار حصة", category:"أخرى", discount:"20%", details:["خصم على المنتجات"], phone:"", location:"عرعر — الحدود الشمالية"},
+ {name:"أثر", category:"أخرى", discount:"30%", details:["خصم على المنتجات"], phone:"", location:"الحدود الشمالية"},
+ {name:"صالون الشفق", category:"أخرى", discount:"خاص", details:["خصم على الخدمات"], phone:"", location:"عرعر"},
+ {name:"معهد تدريب — دورات ودبلومات", category:"أخرى", discount:"خاص", details:["على كافة الدورات والدبلومات"], phone:"", location:"عرعر — الحدود الشمالية"},
+ {name:"قاعة أفراح ومناسبات", category:"أخرى", discount:"خاص", details:["خصم على الحجوزات"], phone:"0534533932", location:"عرعر — الحدود الشمالية"},
+ {name:"أمير برج برد", category:"أخرى", discount:"خاص", details:["خصومات على الخدمات"], phone:"0556332727", location:"الحدود الشمالية"},
+ {name:"تكنو (TECHNO) للاتصالات", category:"أخرى", discount:"خاص", details:["خصم على المنتجات والخدمات"], phone:"", location:"الحدود الشمالية"},
+],
+"جازان":[
+ {name:"روح (RAWAH) — مجمع طبي متكامل", category:"المستشفيات", discount:"25%", details:["مجمع طبي متكامل + نادي صحي ورياضي","صالون تجميلي + كافية نسائي","طوارئ - أسنان - جلدية - ليزر - باطنية أطفال - نساء وولادة","مساج - حمام مغربي - مكياج - نادي رياضي للأطفال والكبار"], phone:"0173222144", location:"جازان"},
+ {name:"مطعم حاشي وغنم ودجاج", category:"كافيهات ومطاعم", discount:"خاص", details:["خصم على المنتجات"], phone:"0553523526", location:"محافظة صامطة — الحزام الجنوبي"},
+ {name:"مخبز ومطعم — الكورنيش", category:"كافيهات ومطاعم", discount:"خاص", details:["خصم على المنتجات"], phone:"", location:"جازان — حي الشاطئ — طريق الكورنيش"},
+ {name:"لمسة البهارات (Lamsat Albaharat)", category:"كافيهات ومطاعم", discount:"خاص", details:["خصم على المنتجات"], phone:"", location:"جازان — طريق الكورنيش"},
+ {name:"راديسون بلو (Radisson Blu)", category:"الفنادق والمنتجعات", discount:"خاص", details:["خصم على جميع أنواع الغرف المفردة والمزدوجة"], phone:"", location:"جازان"},
+],
+"نجران":[],
+"عسير":[],
+"الجوف":[
+ {name:"المهيدب لطب الأسنان (Al Muhaidb Dental)", category:"العيادات التجميلية", discount:"خاص", details:["خصومات على خدمات الأسنان"], phone:"+966558922293", location:"سكاكا"},
+ {name:"زي بيتك.. وأكثر", category:"كافيهات ومطاعم", discount:"خاص", details:["خصم على المنتجات"], phone:"", location:"الجوف"},
+ {name:"تنسيق حفلات ومناسبات", category:"أخرى", discount:"خاص", details:["تنسيق الحفلات والمناسبات","الأعراس والخطوبات"], phone:"", location:"الجوف"},
+],
+"الباحة":[
+ {name:"مركز مدار البسمة", category:"العيادات التجميلية", discount:"خاص", details:["خصومات على الخدمات"], phone:"+966539202963", location:"الباحة — طريق الملك عبدالعزيز — رغدان"},
+],
+};
+
+// بناء قاعدة البيانات الكاملة: عروض الفرع + العروض المشتركة
+function buildSeed(){
+  const all = [];
+  REGIONS.forEach(region => {
+    (REGION_DATA[region] || []).forEach((item, idx) => {
+      all.push({...item, id:`${region}-${idx}`, region, source:"official", shared:false,
+        scope: item.scope || "يشمل الموظفين وذويهم"});
+    });
+    SHARED.forEach(sh => {
+      all.push({...sh, id:`${region}-${sh.id}`, region, source:"official", shared:true});
+    });
+  });
+  return all;
+}
+
+/* =====================================================================
+   مصدر التحديثات المركزي (Google Sheets)
+   ---------------------------------------------------------------------
+   أي صف يُضاف في جدول Google Sheets المنشور يظهر تلقائياً لكل من يفتح
+   الرابط — بدون إعادة رفع الملف إلى Netlify إطلاقاً.
+   ضع رابط CSV المنشور بين علامتي التنصيص أدناه (السطر التالي فقط):
+===================================================================== */
+const SHEET_CSV_URL = "";
+/* أعمدة الجدول بالترتيب (الصف الأول عناوين):
+   الفرع | الاسم | الفئة | الخصم | التفاصيل | الهاتف | الموقع | النطاق
+   - التفاصيل: افصل بين النقاط بعلامة | داخل الخلية الواحدة
+   - الفرع: بنفس أسماء الفروع المعتمدة (تبوك، الرياض، مكة المكرمة...) */
+
+let allData = buildSeed();
+let sheetConnected = false;
+let activeRegion = "تبوك";
+let activeCategory = "الكل";
+let searchTerm = "";
+let isAdmin = false;
+
+const $ = s => document.querySelector(s);
+
+function escapeHtml(str){
+  if(str === undefined || str === null) return "";
+  return String(str).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+function showToast(msg){
+  const t = $("#toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(showToast._t);
+  showToast._t = setTimeout(()=>t.classList.remove("show"), 2500);
+}
+
+/* ===== Storage: داخل Claude → مشترك، خارجها → محلي ===== */
+const hasCloudStorage = (typeof window.storage !== "undefined") && window.storage && typeof window.storage.get === "function";
+function setModeBanner(){
+  const el = $("#modeBanner"), txt = $("#modeBannerText");
+  if(sheetConnected){
+    el.className = "mode-banner mode-cloud";
+    txt.textContent = "متصل بجدول التحديثات المركزي — أي إضافة في الجدول تظهر تلقائياً لجميع الزوار";
+  } else if(hasCloudStorage){
+    el.className = "mode-banner mode-cloud";
+    txt.textContent = "وضع التجميع المباشر مفعّل — الإضافات تظهر لكل من يفتح هذا الرابط داخل Claude";
+  } else {
+    el.className = "mode-banner mode-local";
+    txt.textContent = "وضع محلي في هذا المتصفح — الإضافات اليدوية تُحفظ على هذا الجهاز فقط";
+  }
+}
+
+/* ===== جلب التحديثات المركزية من Google Sheets ===== */
+function parseCSV(text){
+  const rows = [];
+  let row = [], field = "", inQuotes = false;
+  for(let i = 0; i < text.length; i++){
+    const ch = text[i];
+    if(inQuotes){
+      if(ch === '"'){
+        if(text[i+1] === '"'){ field += '"'; i++; }
+        else inQuotes = false;
+      } else field += ch;
+    } else {
+      if(ch === '"') inQuotes = true;
+      else if(ch === ","){ row.push(field); field = ""; }
+      else if(ch === "\n"){ row.push(field); rows.push(row); row = []; field = ""; }
+      else if(ch !== "\r") field += ch;
+    }
+  }
+  if(field.length || row.length){ row.push(field); rows.push(row); }
+  return rows;
+}
+
+async function fetchSheetData(){
+  const url = window._OVERRIDE_SHEET_URL || SHEET_CSV_URL;
+  if(!url) return [];
+  try{
+    const sep = url.includes("?") ? "&" : "?";
+    const res = await fetch(url + sep + "t=" + Date.now(), {cache:"no-store"});
+    if(!res.ok) return [];
+    const text = await res.text();
+    const rows = parseCSV(text);
+    if(rows.length < 2) return [];
+    const items = [];
+    for(let i = 1; i < rows.length; i++){
+      const r = rows[i];
+      const region = (r[0]||"").trim();
+      const name = (r[1]||"").trim();
+      const discount = (r[3]||"").trim();
+      if(!region || !name || !discount) continue;
+      if(!REGIONS.includes(region)) continue;
+      const cat = (r[2]||"").trim();
+      items.push({
+        id: "sheet-" + i,
+        region, name,
+        category: CATEGORIES.includes(cat) ? cat : "أخرى",
+        discount,
+        details: (r[4]||"").split("|").map(s=>s.trim()).filter(Boolean),
+        phone: (r[5]||"").trim(),
+        location: (r[6]||"").trim() || region,
+        scope: (r[7]||"").trim() || "يشمل الموظفين وذويهم",
+        source: "sheet", shared:false
+      });
+    }
+    sheetConnected = true;
+    return items;
+  }catch(e){
+    return [];
+  }
+}
+async function storageGet(key){
+  if(hasCloudStorage){
+    try{ const r = await window.storage.get(key, true); return (r && r.value) ? r.value : null; }catch(e){ return null; }
+  }
+  try{ return localStorage.getItem(key); }catch(e){ return null; }
+}
+async function storageSet(key, value){
+  if(hasCloudStorage){
+    try{ const r = await window.storage.set(key, value, true); return !!r; }catch(e){ return false; }
+  }
+  try{ localStorage.setItem(key, value); return true; }catch(e){ return false; }
+}
+
+async function loadStoredData(){
+  // الأولوية 1: جلب من Google Sheets (يظهر لجميع الزوار)
+  const sheetItems = await fetchSheetData();
+  if(sheetItems.length > 0){
+    allData = [...buildSeed(), ...sheetItems];
+    setModeBanner();
+    renderAll();
+    return;
+  }
+  // الأولوية 2: جلب من التخزين المحلي/المشترك (احتياطي)
+  const raw = await storageGet("momaiz-all-regions-added");
+  if(raw){
+    try{
+      const added = JSON.parse(raw);
+      if(Array.isArray(added)) allData = [...buildSeed(), ...added];
+    }catch(e){}
+  }
+  renderAll();
+}
+async function saveAddedData(){
+  const added = allData.filter(it => it.source === "manual");
+  const ok = await storageSet("momaiz-all-regions-added", JSON.stringify(added));
+  if(!ok) showToast("تعذّر الحفظ — حاول مجدداً");
+  return ok;
+}
+function getApiUrl(){
+  return localStorage.getItem("momaiz-api-url") || "";
+}
+function setApiUrl(url){
+  localStorage.setItem("momaiz-api-url", url);
+}
+async function postToApi(item){
+  const url = getApiUrl();
+  if(!url) return false;
+  try{
+    const res = await fetch(url, {
+      method:"POST", redirect:"follow",
+      headers:{"Content-Type":"text/plain"},
+      body: JSON.stringify({...item, pin:"1234"})
+    });
+    const data = await res.json();
+    return !!data.success;
+  }catch(e){ return false; }
+}
+
+/* ===== Rendering ===== */
+function regionCount(region){
+  return allData.filter(it => it.region === region).length;
+}
+function buildRegionBar(){
+  const bar = $("#regionBar");
+  bar.innerHTML = "";
+  REGIONS.forEach(r => {
+    const btn = document.createElement("button");
+    btn.className = "region-chip" + (r===activeRegion ? " active" : "");
+    btn.innerHTML = `${escapeHtml(r)} <span class="rcount">(${regionCount(r)})</span>`;
+    btn.onclick = () => { activeRegion = r; activeCategory = "الكل"; renderAll(); };
+    bar.appendChild(btn);
+  });
+}
+function buildChips(){
+  const regionItems = allData.filter(it => it.region === activeRegion);
+  const counts = {};
+  regionItems.forEach(it => { counts[it.category] = (counts[it.category]||0)+1; });
+  const row = $("#chipsRow");
+  row.innerHTML = "";
+  ["الكل", ...CATEGORIES].forEach(cat => {
+    const count = cat === "الكل" ? regionItems.length : (counts[cat]||0);
+    if(cat !== "الكل" && count === 0) return;
+    const btn = document.createElement("button");
+    btn.className = "chip" + (cat===activeCategory ? " active" : "");
+    btn.innerHTML = (cat==="الكل" ? "الكل" : `${CAT_ICONS[cat]||""} ${escapeHtml(cat)}`) + ` <span class="count">(${count})</span>`;
+    btn.onclick = () => { activeCategory = cat; buildChips(); renderGrid(); };
+    row.appendChild(btn);
+  });
+}
+function matchesSearch(item){
+  if(!searchTerm) return true;
+  const hay = [item.name, item.category, item.discount, item.location, ...(item.details||[])].join(" ").toLowerCase();
+  return hay.includes(searchTerm.toLowerCase());
+}
+function renderGrid(){
+  const grid = $("#grid");
+  const list = allData.filter(it =>
+    it.region === activeRegion &&
+    (activeCategory === "الكل" || it.category === activeCategory) &&
+    matchesSearch(it)
+  );
+  $("#regionTitle").textContent = `فرع ${activeRegion}`;
+  $("#emptyState").style.display = list.length ? "none" : "block";
+  $("#countBadge").textContent = `📋 ${allData.length} عرضاً في ${REGIONS.length} فرعاً — ${list.length} ضمن العرض الحالي`;
+  grid.innerHTML = "";
+  list.forEach(it => {
+    const card = document.createElement("div");
+    card.className = "card";
+    const phone = (it.phone||"").split(/[\/,-]/)[0].trim();
+    const telHref = phone ? phone.replace(/[^\d+]/g,"") : "";
+    card.innerHTML = `
+      <div class="card-top-row">
+        <span class="cat-tag">${CAT_ICONS[it.category]||"✨"} ${escapeHtml(it.category)}</span>
+        <span>
+          ${it.shared ? '<span class="shared-tag">جميع الفروع</span>' : ""}
+          ${it.source === "manual" ? '<span class="new-tag">✨ جديد</span>' : ""}
+        </span>
+      </div>
+      <h3>${escapeHtml(it.name)}</h3>
+      <div class="discount-row">
+        <span class="discount-num">${escapeHtml(it.discount)}</span>
+        <span class="discount-label">خصم</span>
+      </div>
+      <ul class="details">${(it.details||[]).map(d=>`<li>${escapeHtml(d)}</li>`).join("")}</ul>
+      <div class="meta">
+        <span>📍 ${escapeHtml(it.location||"—")}</span>
+        ${phone ? `<span>📞 <a href="tel:${telHref}">${escapeHtml(phone)}</a></span>` : ""}
+        <span>👪 ${escapeHtml(it.scope||"يشمل الموظفين وذويهم")}</span>
+      </div>`;
+    grid.appendChild(card);
+  });
+}
+function renderAll(){
+  buildRegionBar();
+  buildChips();
+  renderGrid();
+}
+
+/* ===== Search ===== */
+$("#searchInput").addEventListener("input", e => { searchTerm = e.target.value; renderGrid(); });
+
+/* ===== Admin ===== */
+function fillSelects(){
+  $("#f_region").innerHTML = REGIONS.map(r=>`<option ${r===activeRegion?"selected":""}>${escapeHtml(r)}</option>`).join("");
+  $("#f_cat").innerHTML = CATEGORIES.map(c=>`<option>${escapeHtml(c)}</option>`).join("");
+}
+const overlay = $("#overlay");
+$("#openAdmin").onclick = () => {
+  overlay.classList.add("show");
+  fillSelects();
+  if(isAdmin){ $("#gateView").style.display="none"; $("#adminView").style.display="block"; renderManageList(); }
+};
+$("#closePanel").onclick = () => overlay.classList.remove("show");
+overlay.addEventListener("click", e => { if(e.target===overlay) overlay.classList.remove("show"); });
+document.addEventListener("keydown", e => { if(e.key==="Escape") overlay.classList.remove("show"); });
+
+function attemptPin(){
+  if($("#pinInput").value === "1234"){
+    isAdmin = true;
+    $("#gateView").style.display="none"; $("#adminView").style.display="block";
+    $("#pinError").style.display="none"; $("#pinInput").value="";
+    renderManageList();
+  } else { $("#pinError").style.display="block"; }
+}
+$("#pinSubmit").onclick = attemptPin;
+$("#pinInput").addEventListener("keydown", e => { if(e.key==="Enter") attemptPin(); });
+
+document.querySelectorAll(".tab-btn").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll(".tab-btn").forEach(b=>b.classList.remove("active"));
+    btn.classList.add("active");
+    ["add","manage","settings"].forEach(t => {
+      const el = $("#tab-"+t);
+      if(el) el.style.display = (t===btn.dataset.tab) ? "block" : "none";
+    });
+    if(btn.dataset.tab==="manage") renderManageList();
+    if(btn.dataset.tab==="settings") loadSettings();
+  };
+});
+
+$("#submitDiscount").onclick = async () => {
+  const region = $("#f_region").value;
+  const name = $("#f_name").value.trim();
+  const discount = $("#f_discount").value.trim();
+  if(!name || !discount){ showToast("الرجاء تعبئة اسم الجهة ونسبة الخصم"); return; }
+  const btn = $("#submitDiscount");
+  btn.disabled = true; btn.textContent = "جارٍ الحفظ…";
+  const item = {
+    id: "manual-" + Date.now(),
+    region, name,
+    category: $("#f_cat").value,
+    discount,
+    details: $("#f_details").value.trim() ? $("#f_details").value.trim().split("\n").filter(Boolean) : [],
+    phone: $("#f_phone").value.trim(),
+    location: $("#f_location").value.trim() || region,
+    scope: $("#f_scope").value,
+    source: "manual", shared:false
+  };
+
+  // محاولة الإرسال عبر API أولاً (يظهر لجميع الزوار)
+  const apiUrl = getApiUrl();
+  if(apiUrl){
+    const ok = await postToApi(item);
+    if(ok){
+      btn.disabled = false; btn.textContent = "حفظ الخصم";
+      showToast("✅ تم الحفظ في قاعدة البيانات المركزية — يظهر الآن لجميع الزوار");
+      $("#f_name").value=""; $("#f_discount").value=""; $("#f_details").value=""; $("#f_phone").value=""; $("#f_location").value="";
+      activeRegion = region;
+      await loadStoredData();
+      return;
+    }
+    showToast("⚠️ تعذّر الاتصال بالقاعدة المركزية — سيُحفظ محلياً");
+  }
+
+  // حفظ احتياطي محلي
+  allData.push(item);
+  await saveAddedData();
+  btn.disabled = false; btn.textContent = "حفظ الخصم";
+  showToast("تم حفظ الخصم محلياً");
+  $("#f_name").value=""; $("#f_discount").value=""; $("#f_details").value=""; $("#f_phone").value=""; $("#f_location").value="";
+  activeRegion = region;
+  renderAll();
+};
+
+function renderManageList(){
+  const box = $("#manageList");
+  const manual = allData.filter(it => it.source === "manual");
+  if(!manual.length){
+    box.innerHTML = `<div style="font-size:12.5px;color:var(--ink-soft);text-align:center;padding:18px;">لا توجد إضافات يدوية حتى الآن.</div>`;
+    return;
+  }
+  box.innerHTML = "";
+  manual.forEach(it => {
+    const row = document.createElement("div");
+    row.className = "row-manage";
+    const span = document.createElement("span");
+    span.textContent = `${it.region} · ${it.name} — ${it.discount}`;
+    const del = document.createElement("button");
+    del.textContent = "حذف";
+    del.onclick = async () => {
+      if(!confirm(`حذف "${it.name}" نهائياً؟`)) return;
+      allData = allData.filter(x => x.id !== it.id);
+      await saveAddedData();
+      renderAll(); renderManageList();
+      showToast("تم الحذف");
+    };
+    row.appendChild(span); row.appendChild(del);
+    box.appendChild(row);
+  });
+}
+
+/* ===== Settings ===== */
+function loadSettings(){
+  const sheetUrl = localStorage.getItem("momaiz-sheet-csv-url") || "";
+  const apiUrl = getApiUrl();
+  const el1 = document.getElementById("f_sheet_url");
+  const el2 = document.getElementById("f_api_url");
+  if(el1) el1.value = sheetUrl;
+  if(el2) el2.value = apiUrl;
+}
+document.getElementById("saveSettingsBtn").onclick = async function(){
+  const sheetUrl = (document.getElementById("f_sheet_url").value || "").trim();
+  const apiUrl = (document.getElementById("f_api_url").value || "").trim();
+  const status = document.getElementById("settingsStatus");
+
+  // حفظ
+  localStorage.setItem("momaiz-sheet-csv-url", sheetUrl);
+  setApiUrl(apiUrl);
+
+  // تحديث SHEET_CSV_URL ديناميكياً (override)
+  window._OVERRIDE_SHEET_URL = sheetUrl;
+
+  status.innerHTML = '<div class="notice">جارٍ اختبار الاتصال…</div>';
+
+  // اختبار CSV
+  let csvOk = false;
+  if(sheetUrl){
+    try{
+      const sep = sheetUrl.includes("?") ? "&" : "?";
+      const res = await fetch(sheetUrl + sep + "t=" + Date.now(), {cache:"no-store"});
+      csvOk = res.ok;
+    }catch(e){ csvOk = false; }
+  }
+
+  // اختبار API
+  let apiOk = false;
+  if(apiUrl){
+    try{
+      const res = await fetch(apiUrl, {cache:"no-store", redirect:"follow"});
+      apiOk = res.ok;
+    }catch(e){ apiOk = false; }
+  }
+
+  let html = "";
+  if(sheetUrl){
+    html += csvOk
+      ? '<div class="notice">✅ رابط CSV يعمل — الخصومات ستُجلب تلقائياً من الجدول عند كل زيارة</div>'
+      : '<div class="notice err-notice">❌ رابط CSV لا يستجيب — تحقق من نشر الجدول على الويب بصيغة CSV</div>';
+  }
+  if(apiUrl){
+    html += apiOk
+      ? '<div class="notice">✅ رابط API يعمل — الإضافات ستُرسل مباشرة إلى الجدول</div>'
+      : '<div class="notice err-notice">❌ رابط API لا يستجيب — تحقق من نشر Apps Script كـ Web App</div>';
+  }
+  if(!sheetUrl && !apiUrl){
+    html = '<div class="notice err-notice">لم يتم إدخال أي رابط — الموقع يعمل بالبيانات المحلية فقط</div>';
+  }
+  status.innerHTML = html;
+
+  // إعادة تحميل البيانات
+  await loadStoredData();
+  showToast("تم حفظ الإعدادات");
+};
+
+/* ===== init ===== */
+// تحميل رابط CSV المحفوظ ديناميكياً
+(function(){
+  const saved = localStorage.getItem("momaiz-sheet-csv-url");
+  if(saved) window._OVERRIDE_SHEET_URL = saved;
+})();
+setModeBanner();
+renderAll();
+loadStoredData();
+</script>
+</body>
+</html>
